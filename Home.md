@@ -1,1 +1,1 @@
-Welcome to the spring-boot-poc wiki!
+This is a simple course management application using Spring Boot and Thymeleaf
